@@ -1,0 +1,64 @@
+.parent{
+  height: 100vh;
+  width: 100vh;
+  background-color: #111;
+  padding: 30px;
+}
+
+.card{
+  height: 400px;
+  width: 300px;
+  background-color: white;
+  border-radius: 20px;
+  padding: 20px;
+  justify-content: space-between;
+}
+
+.card .top{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+}
+.center h3{
+  font-size: 20px;
+  font-weight: 600;
+}
+.center h3 span{
+  font-weight: 400;
+  color: gray;
+  font-size: 14px;
+}
+
+.cener h2{
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 10px;
+}
+.top img{
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  border: 1px solid #dadada;
+  padding: 2px;
+}
+.top button{
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 1px solid #dadada;
+  align-items: center;
+  background-color: #111;
+  color: white;
+  gap: 3px;
+
+}
+.center{
+  dis
+
+}
+.bottom{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  align-items: center;
+}
